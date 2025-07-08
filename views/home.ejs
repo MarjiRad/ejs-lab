@@ -1,0 +1,21 @@
+
+<%- include('./partials/html-head') %>
+
+<%- include('./partials/nav') %>
+
+
+  <h1><%= greenByteBistro.name %></h1>
+
+  <address><%= greenByteBistro.address %></address>
+
+  <p><%= greenByteBistro.phone %></p>
+  
+  <% if(greenByteBistro.isOpen === true) { %>
+    <p>Yes, We are open!</p>
+  <% } else { %>
+    <p>Sorry, We are closed!</p>
+  <% } %>
+
+
+<%- include('./partials/foot') %>  
+

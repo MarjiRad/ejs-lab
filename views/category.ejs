@@ -1,0 +1,21 @@
+
+<%- include('./partials/html-head') %>
+
+<%- include('./partials/nav') %>
+
+
+  <h1><%= title %></h1>
+
+  <ul>
+    <% filteredMenu.forEach(item => { %>
+      <li>
+        <strong><%= item.name %><%= item.rating === 5 ? ' ⭐' : '' %></strong>&nbsp;&nbsp; $<%= item.price.toFixed(2) %><br>
+        Rating <%= item.rating %><br>
+        Details: <%= item.details %>
+      </li>
+    <% }) %>
+  </ul>
+
+  <a href="/menu">⬅ Back to Full Menu</a>
+
+  <%- include('./partials/foot') %>
